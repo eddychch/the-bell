@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2026-12-30",
+    "stories": [
+      [
+        "US Economy",
+        "Fed officials see more rate hikes ahead in 2027",
+        "Minutes released Wednesday showed nearly all officials anticipated further tightening after December’s quarter-point hike took the policy range to 4%–4.25%. Global stocks slipped.",
+        "Higher expected rates raise the discount rate investors use to value future earnings. The key question is how much tightening bond prices already reflect.",
+        "If SOFR rises 50 basis points, a borrower with $1 billion of unhedged floating debt pays $5 million more annually once loans reset. Existing fixed-rate bonds push that pressure out to refinancing.",
+        "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+      ],
+      [
+        "Technology",
+        "Who bears the risk of the AI building boom?",
+        "US stocks fell as investors questioned how quickly AI infrastructure will earn back the billions borrowed to build it.",
+        "The extra percentage point of widening for data center projects reflects a distinction that matters to investors. A cloud company can pay interest from existing businesses. A new facility may need one anchor customer to start paying rent on schedule.",
+        "Compare the lease term with the debt maturity. If a major tenant can walk away before refinancing, lenders may demand more equity or a parent guarantee.",
+        "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+        "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+      ],
+      [
+        "Energy",
+        "Oil slides about 3% on a surprise US inventory build",
+        "Crude fell Wednesday despite heading for its largest annual gain since 2021, a year-end reminder of how sharply the Middle East war moved energy prices.",
+        "A sustained drop could ease freight costs and inflation. A single inventory report offers little evidence that the broader supply risks have passed.",
+        "Check hedge expirations before changing earnings estimates. Lower spot prices can hurt an unhedged producer immediately while a hedged airline may wait months to see savings.",
+        "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+        "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/"
+      ],
+      [
+        "Asia Pacific",
+        "China’s factories face a third month of contraction",
+        "Economists polled by Reuters expect December manufacturing PMI of 49.5, up from 49.4 but below the 50 threshold for expansion. The official reading is due December 31.",
+        "Weak domestic demand could weigh on industrial metals and machinery exporters. Watch new orders for clues about whether factories will lift production early next year.",
+        "For a supplier starting at 5.0× debt to EBITDA, a 15% earnings decline takes leverage to 5.88× with debt unchanged. Test covenant headroom against that downside.",
+        "https://www.reuters.com/markets/asia/chinas-factory-sector-expected-extend-declines-december-2026-12-30/"
+      ]
+    ],
+    "notes": [
+      [
+        "4.00–4.25% · Fed target range",
+        "The December 9 rate hike was unanimous. Wednesday’s minutes shed light on what could come next. Officials’ projections clustered around two or three more quarter-point moves, with investors looking to January 26–27 for the next decision.",
+        "The debate centers on why inflation has persisted. Officials increasingly pointed to strong demand, including spending on AI infrastructure. If domestic investment is keeping prices high, a decline in oil prices alone may do less to cool inflation than investors hope.",
+        "Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks",
+        "Federal Reserve minutes, via Reuters · Dec 30",
+        "Reuters · Fed minutes",
+        "Reuters · Global markets"
+      ],
+      [
+        "100 bps · Gap in spread widening",
+        "SpaceX fell 2.3% after a report that its engineers used Anthropic models to train Grok. The dispute landed as investors were already questioning when spending on new computing capacity would start paying for itself.",
+        "Bond prices show where investors see the most risk. In a December 2 analysis of 110 bonds, Reuters found that median spreads widened 118 basis points for data center projects over three months, compared with 30 for chipmakers and 18 for large cloud companies.",
+        "High yield people like to know how much cash flow is coming, when that cash flow is coming",
+        "Larry Holzenthaler, Catalyst Funds, via Reuters · Dec 2",
+        "Reuters · US market close",
+        "Reuters · AI debt analysis"
+      ],
+      [
+        "7.1 million barrels · Inventory surprise",
+        "Analysts expected US crude inventories to fall by 2.1 million barrels. Instead, stocks rose by 5 million to 428.3 million in the week ending December 25. Refineries processed less oil and exports slowed, leaving more crude in storage.",
+        "Even after Wednesday’s drop, Brent was up 43% for the year and US crude was up 33%. Traders are weighing the risk of further Middle East supply disruptions against the possibility that producers will pump more oil than buyers need next year.",
+        "Rising US inventories and expectations of a substantial global supply surplus in 2027 are increasingly exerting downward pressure on oil prices",
+        "MUFG analysts, via Reuters · Dec 30",
+        "Reuters · Oil and inventories",
+        "Reuters · Year in markets"
+      ],
+      [
+        "49.5 · December forecast",
+        "If the forecast holds, December would mark the third consecutive month of shrinking factory activity. The slight rise from November would indicate a slower contraction. The survey measures how widely business conditions are improving, so a reading of 49.5 does not imply output fell 0.5%.",
+        "Industrial profit growth slowed in November even as demand for AI electronics helped some manufacturers. Beijing and Washington extended their trade truce by six months, but proposed US restrictions on advanced chips could put one of the stronger parts of the economy under pressure.",
+        "manufacturers contended with elevated input costs and soft demand at home",
+        "Reuters reporting · Dec 30",
+        "Reuters · China PMI poll"
+      ]
+    ]
+  }
+]
