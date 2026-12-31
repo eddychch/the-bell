@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-31",
+    "stories": [
+      [
+        "Energy & geopolitics",
+        "Brent jumps 6% as Washington weighs fresh strikes on Iran",
+        "Oil more than reversed Wednesday’s losses after reports that President Trump was considering another round of attacks on Iran. US equity futures edged lower before the year’s final session.",
+        "A brief price spike raises immediate costs for unhedged fuel buyers. A sustained one could also keep inflation expectations elevated, putting pressure on long-dated bonds and the valuations of companies whose profits lie far in the future.",
+        "For a carrier buying 10 million gallons a month, a sustained 20-cent increase per gallon would cost $2 million monthly before hedges. If fuel surcharges reset quarterly, test whether the revolver can cover a $6 million gap before collections catch up.",
+        "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+        "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+      ],
+      [
+        "China",
+        "China’s factories produce more as new orders keep shrinking",
+        "December’s official manufacturing PMI came in at 49.5, matching yesterday’s forecast. The split between production and demand matters more for margins than the slight improvement in the headline.",
+        "If output outruns sales, factories may discount goods or seek buyers abroad. That could lower input costs for overseas customers while squeezing manufacturers competing with Chinese exports. Watch inventories alongside new orders.",
+        "A supplier with $365 million of annual cost of goods sold ties up roughly $10 million if inventory days rise by ten, assuming stable costs. That cash drain can weaken debt service capacity even before reported EBITDA falls.",
+        "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+        "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html"
+      ],
+      [
+        "Currencies",
+        "India’s rupee closes stronger but records a ninth year of losses",
+        "The rupee finished Thursday at 93.46 per US dollar, down about 4% over 2026. A late rebound softened the blow from expensive oil and foreign investors selling Indian equities.",
+        "India imports much of its oil and relies on capital inflows to fund its current account deficit. A renewed increase in crude prices could lift demand for dollars just as the currency regains ground. Exporters paid in dollars have a partial cushion.",
+        "For a company earning rupees, a $100 million unhedged maturity costs ₹9.346 billion at the closing rate. A return to 96.96 would add ₹350 million to the payoff. Check how much dollar revenue arrives before the maturity date.",
+        "https://www.reuters.com/world/india/hawkish-fed-minutes-higher-oil-prices-weigh-indian-rupee-2026-12-31/"
+      ]
+    ],
+    "notes": [
+      [
+        "$89.46 · Brent at 6:30 a.m. ET",
+        "Brent futures gained $5.14 a barrel, or 6.1%, while US benchmark WTI rose 6.2% to $81.12. Houthi strikes on Saudi Arabia had already pushed prices higher before the report about Iran.",
+        "The New York Times report described an option under consideration. Washington had yet to announce a decision in the reporting reviewed. Traders were pricing the risk of supply disruption before any new loss of Iranian production was established.",
+        "We are likely starting 2027 with a great deal of geopolitical uncertainty that will potentially underpin prices",
+        "Ole Hansen, Saxo Bank, via Reuters · Dec 31",
+        "Reuters · Oil and Iran",
+        "Reuters · US futures"
+      ],
+      [
+        "51.2 · Production index, a three-month high",
+        "The factory PMI rose a tenth of a point from November but stayed below 50 for a third straight month. Production expanded while new orders remained below the threshold for growth.",
+        "China’s statistics bureau reported two consecutive months of readings above 52 for both output and orders in industries including pharmaceuticals and specialty equipment. Rubber and plastics were weaker. Across the broader economy, the composite output index rose to 50.4, indicating modest expansion.",
+        "output picked up",
+        "Reuters · Dec 31",
+        "Reuters · Factory survey",
+        "National Bureau of Statistics · Sector breakdown"
+      ],
+      [
+        "96.96 · Rupees per dollar at May’s record low",
+        "The currency approached its May low again in October before rallying in the final two months. Reuters attributed the recovery to policy support, cheaper oil over that period and returning foreign capital.",
+        "The timing matters. The late-year recovery coincided with a shift in investor appetite away from AI stocks. A stronger currency on the last trading day alone offers little evidence that India’s dependence on foreign financing has eased.",
+        "the rupee rebounded sharply in the last two months of 2026",
+        "Reuters · Dec 31",
+        "Reuters · Rupee year-end close",
+        ""
+      ]
+    ]
+  },
+  {
     "date": "2026-12-30",
     "stories": [
       [
