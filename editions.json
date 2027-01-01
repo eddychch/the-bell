@@ -1,5 +1,65 @@
 [
   {
+    "date": "2027-01-01",
+    "stories": [
+      [
+        "Geopolitics & energy",
+        "Trump says new Iran strikes aren’t imminent after oil jumps 7%",
+        "President Trump played down the prospect of immediate US action against Iran on Thursday evening. Tehran signaled interest in regional talks, leaving oil buyers to weigh a possible diplomatic opening against continued attacks.",
+        "The timing matters. Thursday’s oil gain preceded the evening remarks. The next session will offer a clearer indication of how much traders are willing to pay for protection against supply disruptions. Watch freight insurance alongside crude for evidence of rising physical delivery costs.",
+        "For a leveraged chemicals producer, compare the timing of feedstock purchases with customer price resets. A $40 increase per ton on 50,000 tons a month would absorb $4 million over a two-month lag. Check available borrowing capacity after letters of credit before assuming the revolver can bridge it.",
+        "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+        "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+      ],
+      [
+        "World trade",
+        "South Korean exports more than double as AI chip sales set a record",
+        "South Korea exported $141.3 billion of goods in December, up 103.3% from a year earlier. Friday’s trade figures beat expectations and showed how much AI spending is flowing through the semiconductor supply chain.",
+        "Chip suppliers can book sales long before their customers earn a return on new computing capacity. The figures support the case for strong near-term supplier revenue. They leave open how profitably data centers can sell that capacity.",
+        "For an equipment supplier seeking a buyout loan, test whether peak earnings can support the proposed debt through a slowdown. At $500 million of debt and $100 million of EBITDA, leverage is 5×. A 20% EBITDA decline takes it to 6.25× before any debt repayment.",
+        "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+      ],
+      [
+        "US economy",
+        "Cyberattacks cloud the US jobless claims tally",
+        "Initial unemployment claims rose 6,000 to a seasonally adjusted 188,000 in the week ending December 26. Disruptions to state filing systems make it hard to tell how much of the change reflects layoffs.",
+        "A low claims count might ordinarily support expectations of tighter monetary policy. Disrupted reporting weakens that inference. A later jump could reflect delayed filings, so compare revisions and payroll growth before changing a rates forecast.",
+        "For a staffing company, watch weekly billable hours and client cancellations. A 5% drop in hours at a constant gross profit per hour cuts $60 million of annual gross profit by $3 million. With fixed overhead, that would bring $15 million of EBITDA down to $12 million and coverage of $6 million in cash interest from 2.5× to 2×.",
+        "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
+        "https://www.dol.gov/index.php/newsroom/releases/eta"
+      ]
+    ],
+    "notes": [
+      [
+        "48% · Approximate 2026 gain in Brent crude",
+        "US security officials met Thursday to discuss the war with Iran after Houthi attacks on Saudi Arabia had already put pressure on oil prices. Crude gained roughly 7% on the final trading day, taking US oil’s annual rise to 41%.",
+        "Asked about further strikes at Mar-a-Lago, Trump said there was no immediate plan but criticized Iran’s conduct. His comments gave no timetable for talks or assurances about the safety of energy shipments.",
+        "Nothing imminent, but Iran is misbehaving",
+        "President Donald Trump, Dec 31 · The Japan Times, Jan 1",
+        "The Japan Times · Washington and Tehran",
+        "Reuters · Year-end oil prices"
+      ],
+      [
+        "$61.6 billion · Approximate December goods surplus",
+        "Exports rose year over year for a 19th consecutive month. Imports climbed 39% to $79.72 billion, above the 35% increase economists expected but slower than November’s 42.4% pace.",
+        "December saw the fastest annual increase in export value since January 1974. The figures measure dollars earned, so a doubling of export revenue alone cannot tell investors how much came from higher prices versus more units shipped.",
+        "the biggest jump since January 1974",
+        "Reuters · Jan 1",
+        "Reuters · South Korean trade figures",
+        ""
+      ],
+      [
+        "182,000 · Revised prior-week claims",
+        "Mississippi reported zero new claims for a sixth consecutive week. Connecticut and Maryland supplied estimates, while federal officials estimated filings for Kansas, Maine and Puerto Rico.",
+        "Thursday’s release covers Christmas week. Seasonal adjustment helps account for normal holiday patterns, but it cannot establish how many workers were unable to submit claims when systems were disrupted.",
+        "an increase of 6,000 from the previous week's revised level",
+        "US Department of Labor · Dec 31",
+        "Reuters · State reporting disruptions",
+        "US Labor Department · Dec 31 weekly claims"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-31",
     "stories": [
       [
